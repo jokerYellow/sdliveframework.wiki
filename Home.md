@@ -1,10 +1,7 @@
-Welcome to the sdliveframework wiki!
+SDLiveProject 是尚直播的 iOS 端 SDK ，可以观看尚直播平台的直播以及点播，集成方便。
 
 * [常见问题](https://github.com/jokerYellow/sdliveframework/wiki/常见问题)
 * [离线下载](https://github.com/jokerYellow/sdliveframework/wiki/离线下载)
-
-
-SDLiveProject 是尚直播的 iOS 端 SDK ，可以观看尚直播平台的直播以及点播，集成方便。
 
 ## 功能
 - [x] 在线观看直播
